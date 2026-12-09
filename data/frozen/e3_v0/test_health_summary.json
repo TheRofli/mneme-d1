@@ -1,0 +1,68 @@
+{
+  "quarantine_mode": "blind_health_check_only_no_attribution",
+  "n_cases": 600,
+  "n_planted_cases": 585,
+  "n_multifactor_cases": 420,
+  "n_errors": 0,
+  "disputed_rate": 0.5966666666666667,
+  "gt_joint_active_rate": 0.8769230769230769,
+  "mean_gt_active_per_multifactor": 2.0547619047619046,
+  "by_lang": {
+    "en": {
+      "n_cases": 100,
+      "disputed_rate": 0.65,
+      "gt_joint_active_rate": 0.8969072164948454,
+      "mean_gt_active_per_multifactor": 2.085714285714286
+    },
+    "ru": {
+      "n_cases": 100,
+      "disputed_rate": 0.6,
+      "gt_joint_active_rate": 0.9285714285714286,
+      "mean_gt_active_per_multifactor": 2.1714285714285713
+    },
+    "es": {
+      "n_cases": 100,
+      "disputed_rate": 0.64,
+      "gt_joint_active_rate": 0.8350515463917526,
+      "mean_gt_active_per_multifactor": 2.0428571428571427
+    },
+    "de": {
+      "n_cases": 100,
+      "disputed_rate": 0.62,
+      "gt_joint_active_rate": 0.8469387755102041,
+      "mean_gt_active_per_multifactor": 1.9857142857142858
+    },
+    "fr": {
+      "n_cases": 100,
+      "disputed_rate": 0.62,
+      "gt_joint_active_rate": 0.8865979381443299,
+      "mean_gt_active_per_multifactor": 1.9714285714285715
+    },
+    "zh": {
+      "n_cases": 100,
+      "disputed_rate": 0.45,
+      "gt_joint_active_rate": 0.8673469387755102,
+      "mean_gt_active_per_multifactor": 2.0714285714285716
+    }
+  },
+  "zero_overlap": {
+    "checked_against_splits": [
+      "calib.jsonl",
+      "dev.jsonl"
+    ],
+    "domain_overlap_count": 0,
+    "case_id_overlap_count": 0,
+    "inert_target_overlap_count": 0,
+    "zero_overlap_verified": true
+  },
+  "hash_verification": {
+    "test_jsonl_sha256": "913761a1533b16075f3ca9e85188c5bd9b9dc6c1de592bd21516e20d8ff97ff1",
+    "manifest_verified": true
+  },
+  "thresholds": {
+    "min_disputed_rate": 0.55,
+    "min_gt_joint_active_rate": 0.85
+  },
+  "health_passed": true,
+  "wall_seconds": 159.83
+}

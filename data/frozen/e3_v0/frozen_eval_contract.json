@@ -1,0 +1,53 @@
+{
+  "contract_version": "mneme-d1-bench-v0",
+  "protocol": "protocols/E3-benchmark-2026-12-05.md",
+  "adr_reference": "ADR-032",
+  "git_commit": "272ab3646fa41b5bd79f5c1154d401ad2d17f3d9",
+  "model_safetensors_sha256": "682f02348dfe4617dd21bba2915c12e805de8cf16327a61e895a831ea681d0ba",
+  "selection_status": "SELECTED_RULE_B_CAP",
+  "selected_rule": "rule_bcap",
+  "engine_selection_rule": "relative_bg_cap",
+  "dev_tuning_status": "tuned_on_dev_at_boundary_single_allowed_adjustment",
+  "s6_empty_mode": "diagnostic",
+  "calibrated_constants": {
+    "theta_min_quantile": 0.95,
+    "theta_min_logit": 0.23090345917310373,
+    "theta_logit_q99": 0.3514776872580585,
+    "theta_cap_logit": 0.3514776872580585,
+    "k_sel": 4.0,
+    "theta_min_floor": 0.2,
+    "k_warn": 2.8,
+    "theta_warn_floor": 0.2,
+    "warn_cap_ratio": 0.7,
+    "warn_on_unopened_groups": true,
+    "theta_empty": 0.15,
+    "sufficiency_v3": {
+      "residual_chosen_max": 0.06,
+      "delta_chosen_min": 0.1,
+      "residual_ratio_max": 0.35
+    }
+  },
+  "e6_primary_acceptance_criterion": "paired_superiority_over_competitor_self_explanations_p_lt_0.05",
+  "e6_absolute_metrics_policy": "publish_with_95pct_cluster_ci_no_hard_stop",
+  "e6_test_acceptance_thresholds": {
+    "mf_active_factor_recall_min": 0.75,
+    "mf_disputed_active_factor_recall_min": 0.7,
+    "single_s123_recovery_min": 0.9,
+    "g2a_per_fragment_fpr_max": 0.05,
+    "g2b_per_case_any_fpr_max": 0.1,
+    "silent_incompleteness_max": 0.1,
+    "s1_found_sufficient_no_omitted_min": 0.5,
+    "s6_empty_precision_min": 0.9,
+    "s6_empty_recall_min": 0.7,
+    "measure_p95_ms_max": 8000.0,
+    "e2e_p95_ms_max": 10000.0,
+    "paired_superiority_p_max": 0.05
+  },
+  "dataset_manifest_sha256": {
+    "calib.jsonl": "9c71b004b85b1c7f64cbfb7847247db5b4052b6583ae8002f9bbcd213bcf23ca",
+    "dev.jsonl": "877c7d055e9d4c9ada534df9155cdf27ba2023df62a3d8f6968fa881c8ebf6c4",
+    "tabular_dev.jsonl": "cc7c41fd5fcdd2c34b1a6e8cfcf73c989f59f780c6b69a740b8a8d23af6df961",
+    "tabular_test.jsonl": "5f717135b8cb7b2b3500d4b0615bb9a76c753f31f7018b374cb6147b58e22b88",
+    "test.jsonl": "913761a1533b16075f3ca9e85188c5bd9b9dc6c1de592bd21516e20d8ff97ff1"
+  }
+}

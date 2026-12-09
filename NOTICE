@@ -1,0 +1,14 @@
+mneme-d1
+Copyright 2026 Gleb Mezin
+
+The code and the writing adapter in this repository are licensed under the Apache License 2.0 (see LICENSE).
+
+This repository redistributes, unchanged, the model elephant-1 by Base Labs (Baseten) in the repository root (`model.safetensors`, configuration,
+tokenizer and serving files).
+elephant-1 is fine-tuned from Qwen3.5-9B. Baseten's modifications are released under the MIT License; Qwen3.5-9B,
+Copyright 2026 Alibaba Cloud, is licensed under the Apache License 2.0. The original LICENSE and NOTICE files of
+elephant-1 are kept in `licenses/elephant-1/`. Source: https://huggingface.co/baselabs/elephant-1,
+revision 2e80345f1e41b2c1eaff8ae2538c0ac657210c44.
+
+mneme-d1 is an independent project. It is not affiliated with or endorsed by Base Labs, Baseten or Alibaba Cloud.
+Qwen is a trademark of Alibaba Cloud.

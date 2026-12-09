@@ -1,0 +1,13 @@
+{
+  "n_cases": 12,
+  "load_s": 290.75912165641785,
+  "max_decision_drift_after_writing": 0.0,
+  "argmax_flips": 0,
+  "same_factors_as_stored_run": 12,
+  "base_probs_match_stored_run": 12,
+  "all_text_present": true,
+  "passed_check": 12,
+  "fallbacks": 0,
+  "explain_s_median": 4.31015157699585,
+  "peak_vram_gib": 21.41740369796753
+}
